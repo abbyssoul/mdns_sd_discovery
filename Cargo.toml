@@ -34,7 +34,7 @@ tokio = { version = "1.52.3", default-features = false, features = ["rt", "sync"
 libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = ["Win32_NetworkManagement_Dns"] }
+windows = { version = "0.101", features = ["Win32_NetworkManagement_Dns"] }
 widestring = "1.2.1"
 
 [target.'cfg(all(unix, not(target_os = "macos")))'.dependencies]
