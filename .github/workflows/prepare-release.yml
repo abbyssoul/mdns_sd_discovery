@@ -71,7 +71,7 @@ jobs:
 
       - name: Install cargo-edit
         if: steps.check.outputs.exists == 'false'
-        uses: taiki-e/cache-cargo-install-action@9ee83daaa7b96a6fab930949ecf1122bba04a389
+        uses: taiki-e/cache-cargo-install-action@ff732f58f8cb7e73ed886cac63425e7da167a519
         # Pinned: cargo-edit is built with the repo toolchain (rust-toolchain.toml),
         # which tracks the rustc Ubuntu PPA builders ship for kinjo. 0.13.14
         # needs rustc 1.97; 0.13.13 is the last release that builds on 1.94.
