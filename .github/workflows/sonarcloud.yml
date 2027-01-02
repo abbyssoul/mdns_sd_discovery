@@ -38,7 +38,7 @@ jobs:
         uses: ./.github/actions/setup
 
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b
+        uses: taiki-e/install-action@81b89d44df846439960c6ad4e5581e1a72ab5ba7
         with:
           tool: cargo-llvm-cov
 
